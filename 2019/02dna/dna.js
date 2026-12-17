@@ -3,8 +3,8 @@ import * as THREE from 'three';
 import { GUI } from 'lil-gui';
 import TWEEN from 'three/addons/libs/tween.module.js';
 
-if (new URLSearchParams(window.location.search).has('embed')) {
-  document.getElementById('home').hidden = true;
+if (!new URLSearchParams(window.location.search).has('embed')) {
+  document.getElementById('home').hidden = false;
 }
 
 const container = document.getElementById('container');
